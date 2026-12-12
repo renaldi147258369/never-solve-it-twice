@@ -1,0 +1,22 @@
+# Secrets — never commit API keys or credentials
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credential*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local demo state
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
